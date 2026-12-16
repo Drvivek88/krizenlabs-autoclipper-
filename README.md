@@ -12,7 +12,9 @@ caption color-size-position-font-pill, title/footer position — aur apna
 look **template** mein save karke baar-baar use karo.
 
 ## Download
-**[Google Drive se download karo](https://drive.google.com/file/d/1eYMzdZ3lW-rI8NO-XTZ9mGrYxOMsXs-f/view?usp=drivesdk)** — zip ke andar screenshots aur Hindi install guide bhi hai.
+**[One-Click Windows version download karo (311 MB)](https://drive.google.com/file/d/1Frk0c5RPB1jaPR5-D3H8iUAYDXkPqY9N/view?usp=drivesdk)** — kuch install nahi karna, zip kholo aur `KriZenLabs-AutoClip` par double-click karo, tool browser mein khul jayega.
+
+Chhota code-only version (270 KB, Python + FFmpeg khud install karna hoga): [Google Drive](https://drive.google.com/file/d/1eYMzdZ3lW-rI8NO-XTZ9mGrYxOMsXs-f/view?usp=drivesdk)
 
 ## Kya karta hai
 - **Ingest**: YouTube/other URL (yt-dlp) ya local video file
