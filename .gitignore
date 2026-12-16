@@ -1,0 +1,38 @@
+# KriZenLabs AutoClip by Dr. Vivek
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# generated clips / jobs / test outputs — never commit videos
+jobs/
+autoclip-output/
+my-clips/
+sample-output/
+sample-output-truncated-audio-test/
+style-tests/
+layout-tests/
+mode-tests/
+test-*/
+*.mp4
+*.mkv
+*.webm
+*.mov
+*.wav
+*.ass
+clips.json
+POSTING.md
+work/
+
+models/*.onnx
+
+# local templates a user saves for themselves (keep the folder + example)
+templates/*.json
+!templates/krizenlabs-default.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
